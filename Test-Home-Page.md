@@ -1,8 +1,8 @@
 # Void Jumper Project Introduction
-Void Jumper is a game software project headed my Greg Ransons.
+Void Jumper is a game software project headed by Greg Ransons.
 ## Basic Structure
 
-_Void Jumper is a top-down ship-traveling game. Asteroids meets Frogger. The ship must use its sensors to discern "trajectory anchors" from the ether, and then initiate a single large thrust toward those anchors. Invisible until detected, multiple anchors manifest and then phase out on a timer; this is regardless of whether the user detects or uses them. All the while the ship is pressured to keep moving by the proximity of asteroids and other space debris. By default, collisions are instant death. The ship can also anchor itself to certain larger objects, orbiting around them indefinitely in safety.  The goal of each level is to reach the exit vortex somewhere far away from the drop-in point._
+_Void Jumper is a top-down ship-traveling game. Asteroids meets Frogger. The ship must use its sensors to discern "trajectory anchors" from the ether, and then initiate a single large thrust toward those anchors. This sudden magnet-like attraction to a distant point constitutes the only movement control in the game, forcing the player to mentally plot the long-range trajectories of all the space debris in order to avoid crashing. Invisible until detected with a click, multiple anchors manifest and then phase out on a timer, waiting to be detected and then utilized for the ship's next jump. As it floats along the last jump's trajectory, the proximity of asteroids and other space debris pressure the ship to keep looking for new anchors; by default, collisions are instant death. For a quick break, the ship can also anchor itself to certain larger objects, orbiting around them indefinitely in safety.  The goal of each level is to reach the exit vortex somewhere far away from the drop-in point._
 
 We talked about making this mobile-friendly, possibly clicking in empty areas of the screen to search for anchors, and clicking on objects to orbit them.
 So far, the only controls discussed are:
